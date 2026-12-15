@@ -1,0 +1,6 @@
+﻿case,segment_id,source,translation,bold_ok,list_ok,code_ok,numbers_ok
+bold,s001,"Energy underpins all sectors of the economy, and improved **access to modern energy services** is central to development.","Энергия является основой всех секторов экономики, а улучшенный **доступ к современным энергетическим услугам** играет центральную роль в развитии.",True,True,True,True
+list,s002,"- Renewable Energy is derived from natural processes that are replenished constantly.
+- Renewable energy technologies (RETs) are technologies that provide modern energy services.","- Возобновляемые источники энергии получаются из природных процессов, которые постоянно восполняются.
+- Технологии использования возобновляемых источников энергии (ВИЭ) — это технологии, обеспечивающие современные энергетические услуги.",True,True,True,True
+code,s001,"Energy underpins all sectors of the economy, and improved access to modern energy services is central to development. Set `MAX_RATE = 200` in `config/params.yaml`.","Энергия является основой всех секторов экономики, а улучшение доступа к современным энергетическим услугам играет центральную роль в развитии. Установите `MAX_RATE = 200` в `config/params.yaml`.",True,True,True,True
